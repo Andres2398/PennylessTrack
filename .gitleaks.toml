@@ -1,0 +1,12 @@
+
+title = "Configuración personalizada de Gitleaks"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Exclusiones de prueba y archivos de ejemplo"
+paths = [
+  '''^\.gitleaks\.toml$''',
+  '''test_.*\.py$'''
+]
